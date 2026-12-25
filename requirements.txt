@@ -1,0 +1,5 @@
+# Project dependencies listed for easy installation with pip
+flask
+requests
+pytest
+gunicorn
